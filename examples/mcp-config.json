@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "procfs": {
+      "command": "node",
+      "args": ["/path/to/mcp-proc/dist/cli.js"],
+      "description": "Linux procfs system information and management"
+    }
+  }
+}
